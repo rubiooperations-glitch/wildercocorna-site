@@ -275,4 +275,116 @@ POSTS = [
 <p>The river level changes with the rain. If the river is very high, for safety we reschedule or offer you another activity.</p>
 <h2>Not sure which one?</h2>
 <p>Tell us how many you are and whether you have rafted before. We'll tell you which river is right for you.</p>'''}},
+{
+ 'slug':'panela-y-trapiche-en-cocorna','img':'trapiche.webp','date':'2026-11-29',
+ 'related':['trapiche-y-cascadas','panela-cascadas-masajes','tour-de-cafe','tour-de-cacao'],
+ 'es':{'title':"Panela y trapiche: así se hace en Cocorná",'short':"Panela y trapiche",
+  'desc':"De la caña al bloque de panela: cómo funciona un trapiche campesino en Cocorná y cómo visitarlo con baño en cascada incluido.",
+  'intro':"En casi todas las fincas de Cocorná hay caña. Y donde hay caña, tarde o temprano hay trapiche. Ver cómo se hace la panela es de esos planes sencillos que la gente termina recordando más que cualquier mirador.",
+  'body':"""<h2>Qué es la panela</h2>
+<p>La panela es el jugo de la caña de azúcar, cocinado hasta que se vuelve un bloque sólido. Sin refinar, sin nada más. En Colombia está en todas partes: en el agua de panela caliente con queso, en el café, en los postres, y en la limonada de panela que te salva después de una caminata.</p>
+<h2>De la caña al bloque, paso a paso</h2>
+<ul class="ticks"><li><b>El corte:</b> se corta la caña madura en la finca y se lleva al trapiche, muchas veces a lomo de mula.</li><li><b>La molienda:</b> la caña pasa por el molino, que exprime el jugo. Lo que sobra, el bagazo, se seca y luego sirve de leña para el fogón.</li><li><b>Las pailas:</b> el jugo se cocina en grandes ollas sobre el fuego, horas y horas, mientras se le saca la espuma.</li><li><b>La miel:</b> cuando espesa se vuelve miel de panela. Ese es el punto en el que todos quieren probar.</li><li><b>Los moldes:</b> la miel se bate y se vierte en moldes, donde se enfría y se endurece hasta ser el bloque que ves en la tienda.</li></ul>
+<h2>Cómo es la visita</h2>
+<p>Con nuestro tour Trapiche y Cascadas sales a las 8:00 a.m., ves el proceso en un trapiche tradicional y pruebas la panela recién hecha. Después caminas a unas cascadas cerca, te bañas en una poza natural y almuerzas al lado del agua. A la 1:00 p.m. más o menos estás de vuelta. Es medio día tranquilo, bueno para familias.</p>
+<p>Si quieres un plan aún más relajado, está la versión con masaje al final del día: trapiche, cascada y masaje.</p>
+<h2>Por qué vale la pena</h2>
+<p>Porque es la vida real del campo antioqueño. Los trapiches son de familias que llevan generaciones haciendo panela, y cada visita les ayuda a mantener viva esa tradición. Y porque la panela tibia, recién salida del molde, no se parece a nada que hayas probado.</p>"""},
+ 'en':{'title':"Panela and the trapiche: how it is made in Cocorná",'short':"Panela and the trapiche",
+  'desc':"From cane to block of panela: how a country sugar cane mill works in Cocorná and how to visit one, waterfall swim included.",
+  'intro':"Almost every farm in Cocorná grows sugar cane. And where there is cane, sooner or later there is a trapiche. Watching panela being made is one of those simple plans people end up remembering more than any viewpoint.",
+  'body':"""<h2>What is panela?</h2>
+<p>Panela is sugar cane juice boiled down until it becomes a solid block. Unrefined, nothing added. In Colombia it is everywhere: in hot agua de panela with cheese, in coffee, in desserts, and in the panela lemonade that saves you after a hike.</p>
+<h2>From cane to block, step by step</h2>
+<ul class="ticks"><li><b>Cutting:</b> ripe cane is cut on the farm and brought to the mill, often by mule.</li><li><b>Milling:</b> the cane goes through the mill, which squeezes out the juice. What is left, the bagasse, is dried and later used as fuel for the fire.</li><li><b>The pans:</b> the juice is boiled in large pans over the fire for hours, while the foam is skimmed off.</li><li><b>The honey:</b> as it thickens it turns into panela honey. That is the moment everyone wants a taste.</li><li><b>The moulds:</b> the honey is beaten and poured into moulds, where it cools and hardens into the block you see in shops.</li></ul>
+<h2>What the visit is like</h2>
+<p>On our Sugarcane Mill and Waterfalls tour you start at 8:00 a.m., see the process at a traditional trapiche and taste freshly made panela. Then you walk to waterfalls nearby, swim in a natural pool and have lunch by the water. You are back around 1:00 p.m. It is an easy half day, good for families.</p>
+<p>For an even more relaxed plan there is a version with a massage at the end: mill, waterfall and massage.</p>
+<h2>Why it is worth it</h2>
+<p>Because this is real country life in Antioquia. The mills belong to families who have made panela for generations, and every visit helps keep that tradition alive. And because warm panela, straight from the mould, tastes like nothing you have had before.</p>"""}},
+{
+ 'slug':'tour-de-cacao-y-cafe-en-cocorna','img':'cacao.webp','date':'2026-11-29',
+ 'related':['tour-de-cacao','tour-de-cafe','trapiche-y-cascadas','cascadia-lodge'],
+ 'es':{'title':"Cacao y café en Cocorná: tours en finca",'short':"Cacao y café",
+  'desc':"Del grano a la taza y del grano a la barra: cómo son los tours de café y de cacao en fincas de Cocorná y San Francisco.",
+  'intro':"Antioquia es tierra de café, y las montañas cálidas alrededor de Cocorná también son buenas para el cacao. Con un tour en finca ves de dónde sale lo que tomas cada mañana, y lo pruebas en el lugar.",
+  'body':"""<h2>El tour de café</h2>
+<p>Recorres los cafetales de una finca tradicional en Cocorná con la familia que la trabaja. Ves todo el camino del café: la mata, la cereza roja, el beneficio, el secado, el tostado y al final la taza. Si es temporada, puedes recoger tus propios granos.</p>
+<p>Es medio día, de nivel fácil, y funciona muy bien para familias y grupos.</p>
+<h2>El tour de cacao y chocolate</h2>
+<p>Este tour es en la región de San Francisco, vecina de Cocorná. Visitas fincas cacaoteras y talleres donde se hace chocolate, y ves el proceso del grano a la barra: la mazorca, la fermentación, el secado, el tostado y la molienda. Al final hay degustación de chocolate colombiano.</p>
+<h2>Qué tienen en común</h2>
+<ul class="ticks"><li>Los guían las familias que cultivan, no un guion de museo.</li><li>Son tranquilos: no hace falta estar en forma.</li><li>Se combinan bien con una cascada, un trapiche o una noche en Cascadia Lodge.</li><li>Te llevas algo a casa: café o chocolate de la finca.</li></ul>
+<h2>Cómo organizarlo</h2>
+<p>La hora de inicio la coordinamos según la fecha. El transporte hasta la finca no está incluido, pero te lo podemos cotizar. Escríbenos con tu fecha y cuántos son, y armamos el plan.</p>"""},
+ 'en':{'title':"Cacao and coffee in Cocorná: farm tours",'short':"Cacao and coffee",
+  'desc':"Bean to cup and bean to bar: what the coffee and cacao farm tours around Cocorná and San Francisco are like.",
+  'intro':"Antioquia is coffee country, and the warm hills around Cocorná are good for cacao too. On a farm tour you see where your morning coffee comes from, and taste it on the spot.",
+  'body':"""<h2>The coffee tour</h2>
+<p>You walk through the coffee plants of a traditional farm in Cocorná with the family who works it. You see the whole journey: the plant, the red cherry, processing, drying, roasting and finally the cup. In season you can pick your own beans.</p>
+<p>It takes half a day, it is easy, and it works very well for families and groups.</p>
+<h2>The cacao and chocolate tour</h2>
+<p>This tour is in the San Francisco area, next to Cocorná. You visit cacao farms and workshops where chocolate is made, and see the journey from bean to bar: the pod, fermenting, drying, roasting and grinding. It ends with a tasting of Colombian chocolate.</p>
+<h2>What they have in common</h2>
+<ul class="ticks"><li>You are guided by the families who grow it, not by a museum script.</li><li>They are easy: no need to be fit.</li><li>They combine well with a waterfall, a sugar cane mill or a night at Cascadia Lodge.</li><li>You take something home: coffee or chocolate from the farm.</li></ul>
+<h2>How to plan it</h2>
+<p>We set the start time based on your date. Transport to the farm is not included, but we can quote it. Send us your date and group size and we'll put the plan together.</p>"""}},
+{
+ 'slug':'paramo-de-sonson','img':'paramo.webp','date':'2026-11-29',
+ 'related':['melcocho-sonson-paramo','jungle-trekking-melcocho','melcocho-2-dias','valle-de-las-cascadas-3-dias'],
+ 'es':{'title':"Páramo de Sonsón: de la selva a los frailejones",'short':"Páramo de Sonsón",
+  'desc':"Cómo es el páramo de Sonsón, por qué es especial y cómo llegar caminando desde el río Melcocho en nuestra ruta de 4 días.",
+  'intro':"Pocas caminatas en Colombia te llevan en pocos días de la selva cálida de un río a un páramo frío. La ruta del Melcocho a Sonsón lo hace: empiezas nadando en pozas y terminas con un saco puesto entre la niebla.",
+  'body':"""<h2>Qué es un páramo</h2>
+<p>Los páramos son ecosistemas de alta montaña que solo existen en los Andes del norte, por encima del bosque. Funcionan como esponjas: guardan el agua de la lluvia y la niebla y la sueltan despacio a los ríos. Su planta más famosa es el frailejón, que solo crece por encima de unos 3.000 metros.</p>
+<h2>El páramo de Sonsón</h2>
+<p>Está en la cordillera Central, entre Antioquia y Caldas, y es uno de los pocos páramos de Antioquia. Su punto más alto es el cerro Las Palomas, a unos 3.340 metros. Allí los investigadores encontraron hace poco una especie nueva de frailejón que solo crece en ese lugar.</p>
+<h2>Cómo llegas con nosotros</h2>
+<p>En la ruta Melcocho-Sonsón de 4 días sales desde El Retiro, caminas por el cañón del río Melcocho, subes hacia su nacimiento y tienes la opción de llegar al páramo. Terminas en Manzanares Arriba, en Sonsón. Duermes en fincas campesinas por el camino.</p>
+<p>Es una ruta muy exigente: subes mucho, varios días seguidos. Es para caminantes en buena forma.</p>
+<h2>Qué tener en cuenta</h2>
+<ul class="ticks"><li><b>El frío:</b> arriba la temperatura baja mucho y la niebla llega rápido. Lleva un buen saco y algo impermeable.</li><li><b>El cuidado:</b> el páramo es frágil. Se camina por los senderos y no se arrancan plantas.</li><li><b>El clima:</b> cambia en minutos. Los guías deciden si se sube según cómo esté el día.</li></ul>
+<h2>Por qué hacer esta ruta</h2>
+<p>Porque en cuatro días ves varios mundos: el río tibio, el bosque de niebla, las fincas de la montaña y el páramo. Y porque casi nadie la hace: vas a caminar días sin cruzarte con otros turistas.</p>"""},
+ 'en':{'title':"Sonsón páramo: from jungle to frailejones",'short':"Sonsón páramo",
+  'desc':"What the Sonsón páramo is like, why it is special, and how to reach it on foot from the Melcocho river on our 4-day route.",
+  'intro':"Few hikes in Colombia take you in a few days from the warm jungle of a river up to a cold páramo. The Melcocho to Sonsón route does: you start swimming in pools and finish wearing a sweater in the mist.",
+  'body':"""<h2>What is a páramo?</h2>
+<p>Páramos are high mountain ecosystems that only exist in the northern Andes, above the forest line. They work like sponges: they soak up rain and mist and release the water slowly into the rivers. Their best known plant is the frailejón, which only grows above roughly 3,000 metres.</p>
+<h2>The Sonsón páramo</h2>
+<p>It lies in the Central Cordillera, between Antioquia and Caldas, and is one of the few páramos in Antioquia. Its highest point is Cerro Las Palomas, at about 3,340 metres. Researchers recently found a new species of frailejón there that grows nowhere else.</p>
+<h2>How you get there with us</h2>
+<p>On the 4-day Melcocho to Sonsón route you start in El Retiro, hike through the Melcocho river canyon, climb towards its source and have the option to reach the páramo. You finish in Manzanares Arriba, in Sonsón. You sleep on country farms along the way.</p>
+<p>It is a very demanding route: lots of climbing, several days in a row. It is for fit hikers.</p>
+<h2>Good to know</h2>
+<ul class="ticks"><li><b>The cold:</b> up high the temperature drops a lot and the mist rolls in fast. Bring a good sweater and a rain layer.</li><li><b>Take care:</b> the páramo is fragile. Stay on the trails and leave the plants alone.</li><li><b>The weather:</b> it changes in minutes. The guides decide whether to go up depending on the day.</li></ul>
+<h2>Why do this route?</h2>
+<p>Because in four days you see several worlds: the warm river, the cloud forest, the mountain farms and the páramo. And because almost nobody does it: you will hike for days without meeting other tourists.</p>"""}},
+{
+ 'slug':'es-seguro-visitar-cocorna','img':'cocorna-valle.webp','date':'2026-11-29',
+ 'related':['trapiche-y-cascadas','jungle-trekking-melcocho','rafting-calderas','valle-de-las-cascadas-1-dia'],
+ 'es':{'title':"Es seguro visitar Cocorná? Una respuesta honesta",'short':"Es seguro Cocorná?",
+  'desc':"La historia de Cocorná, cómo es hoy y qué precauciones normales tomar. Una respuesta honesta de quienes viven y trabajan allí.",
+  'intro':"Es la pregunta que más nos hacen, sobre todo los viajeros de afuera. Preferimos contestarla con honestidad: ni con miedo, ni prometiendo que no existe ningún riesgo.",
+  'body':"""<h2>El pasado</h2>
+<p>Como gran parte del Oriente antioqueño, Cocorná vivió años muy duros por el conflicto armado, sobre todo alrededor del año 2000. Muchas familias tuvieron que dejar sus veredas. Eso no se esconde aquí: es parte de la historia del pueblo.</p>
+<h2>Cómo es hoy</h2>
+<p>Hoy Cocorná es un pueblo tranquilo de montaña, lleno de familias de Medellín que vienen el fin de semana a los charcos, a las fincas y a los ríos. Muchas de las personas que sufrieron la violencia son hoy las que lideran proyectos de turismo, de café, de panela y de cacao. Cuando vienes, ellas son las que te reciben.</p>
+<p>Eso sí: Colombia sigue teniendo grupos armados en algunas zonas, y en 2025 hubo noticias de ataques contra la fuerza pública en varios municipios de Antioquia, Cocorná entre ellos. Esos hechos se dirigen contra policías y militares, no contra visitantes, pero es justo que lo sepas.</p>
+<h2>Precauciones normales</h2>
+<ul class="ticks"><li><b>Ve con guía local</b> a las caminatas largas: conocen el terreno, el clima y a la gente de cada vereda.</li><li><b>Respeta el río:</b> el mayor riesgo real aquí es la naturaleza. Con lluvia, los ríos crecen rápido. Nuestros guías deciden si se cruza o no.</li><li><b>Viaja de día</b> por la carretera Medellín-Bogotá y no dejes cosas de valor a la vista en el carro.</li><li><b>Revisa los consejos de viaje</b> de tu país antes de venir, como harías para cualquier destino.</li></ul>
+<h2>Lo que hacemos nosotros</h2>
+<p>Trabajamos con guías y familias del lugar que conocemos desde hace años. Seguimos lo que pasa en la zona y, si algo cambia, ajustamos la ruta o la fecha. Si tienes dudas antes de reservar, escríbenos por WhatsApp y te contamos cómo está todo en este momento.</p>"""},
+ 'en':{'title':"Is Cocorná safe to visit? An honest answer",'short':"Is Cocorná safe?",
+  'desc':"Cocorná's history, what it is like today and which normal precautions to take. An honest answer from people who live and work there.",
+  'intro':"It is the question we get most, especially from travellers from abroad. We would rather answer it honestly: without fear, and without promising there is no risk at all.",
+  'body':"""<h2>The past</h2>
+<p>Like much of Eastern Antioquia, Cocorná went through very hard years during the armed conflict, especially around the year 2000. Many families had to leave their villages. That is not hidden here: it is part of the town's story.</p>
+<h2>What it is like today</h2>
+<p>Today Cocorná is a quiet mountain town, full of families from Medellín who come at the weekend for the river pools, the farms and the rivers. Many of the people who suffered the violence now lead tourism, coffee, panela and cacao projects. When you visit, they are the ones who welcome you.</p>
+<p>That said: Colombia still has armed groups in some areas, and in 2025 there were reports of attacks on the security forces in several towns in Antioquia, Cocorná among them. Those incidents target police and soldiers, not visitors, but it is fair that you know.</p>
+<h2>Normal precautions</h2>
+<ul class="ticks"><li><b>Go with a local guide</b> on longer hikes: they know the terrain, the weather and the people in each village.</li><li><b>Respect the river:</b> the biggest real risk here is nature. After rain, rivers rise fast. Our guides decide whether to cross.</li><li><b>Travel by day</b> on the Medellín-Bogotá highway and keep valuables out of sight in the car.</li><li><b>Check your government's travel advice</b> before you come, as you would for any destination.</li></ul>
+<h2>What we do</h2>
+<p>We work with local guides and families we have known for years. We follow what happens in the area and, if something changes, we adjust the route or the date. If you have doubts before booking, message us on WhatsApp and we will tell you how things are right now.</p>"""}},
 ]
