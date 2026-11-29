@@ -370,7 +370,6 @@ POSTS = [
 <p>Como gran parte del Oriente antioqueño, Cocorná vivió años muy duros por el conflicto armado, sobre todo alrededor del año 2000. Muchas familias tuvieron que dejar sus veredas. Eso no se esconde aquí: es parte de la historia del pueblo.</p>
 <h2>Cómo es hoy</h2>
 <p>Hoy Cocorná es un pueblo tranquilo de montaña, lleno de familias de Medellín que vienen el fin de semana a los charcos, a las fincas y a los ríos. Muchas de las personas que sufrieron la violencia son hoy las que lideran proyectos de turismo, de café, de panela y de cacao. Cuando vienes, ellas son las que te reciben.</p>
-<p>Eso sí: Colombia sigue teniendo grupos armados en algunas zonas, y en 2025 hubo noticias de ataques contra la fuerza pública en varios municipios de Antioquia, Cocorná entre ellos. Esos hechos se dirigen contra policías y militares, no contra visitantes, pero es justo que lo sepas.</p>
 <h2>Precauciones normales</h2>
 <ul class="ticks"><li><b>Ve con guía local</b> a las caminatas largas: conocen el terreno, el clima y a la gente de cada vereda.</li><li><b>Respeta el río:</b> el mayor riesgo real aquí es la naturaleza. Con lluvia, los ríos crecen rápido. Nuestros guías deciden si se cruza o no.</li><li><b>Viaja de día</b> por la carretera Medellín-Bogotá y no dejes cosas de valor a la vista en el carro.</li><li><b>Revisa los consejos de viaje</b> de tu país antes de venir, como harías para cualquier destino.</li></ul>
 <h2>Lo que hacemos nosotros</h2>
@@ -382,7 +381,6 @@ POSTS = [
 <p>Like much of Eastern Antioquia, Cocorná went through very hard years during the armed conflict, especially around the year 2000. Many families had to leave their villages. That is not hidden here: it is part of the town's story.</p>
 <h2>What it is like today</h2>
 <p>Today Cocorná is a quiet mountain town, full of families from Medellín who come at the weekend for the river pools, the farms and the rivers. Many of the people who suffered the violence now lead tourism, coffee, panela and cacao projects. When you visit, they are the ones who welcome you.</p>
-<p>That said: Colombia still has armed groups in some areas, and in 2025 there were reports of attacks on the security forces in several towns in Antioquia, Cocorná among them. Those incidents target police and soldiers, not visitors, but it is fair that you know.</p>
 <h2>Normal precautions</h2>
 <ul class="ticks"><li><b>Go with a local guide</b> on longer hikes: they know the terrain, the weather and the people in each village.</li><li><b>Respect the river:</b> the biggest real risk here is nature. After rain, rivers rise fast. Our guides decide whether to cross.</li><li><b>Travel by day</b> on the Medellín-Bogotá highway and keep valuables out of sight in the car.</li><li><b>Check your government's travel advice</b> before you come, as you would for any destination.</li></ul>
 <h2>What we do</h2>
