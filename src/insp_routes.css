@@ -292,3 +292,4 @@ a.teaser:hover .teaser-h{text-decoration:underline;text-decoration-thickness:2px
 .post-more ul{margin:6px 0 0}
 .blog-grid .bmeta{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;opacity:.9;max-width:36ch}
 @media (max-width:760px){.post-body p{font-size:17px;line-height:28px}.post-cta{padding:22px}}
+.tile h2.as-h3{font-size:22px;line-height:27px;color:#fff;margin:0}

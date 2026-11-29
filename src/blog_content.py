@@ -4,11 +4,11 @@ POSTS = [
 {
  'slug':'que-hacer-en-cocorna','img':'valle-cascada.webp','date':'2026-11-29',
  'related':['valle-de-las-cascadas-2-dias','jungle-trekking-melcocho','rafting-santo-domingo','trapiche-y-cascadas'],
- 'es':{'title':"Qué hacer en Cocorná: cascadas, ríos y fincas campesinas",'short':"Qué hacer en Cocorná",
+ 'es':{'title':"Qué hacer en Cocorná: cascadas, ríos y fincas",'short':"Qué hacer en Cocorná",
   'desc':"Guía de Cocorná, Antioquia: el Valle de las Cascadas, el río Melcocho, rafting, rapel, trapiches y noches en fincas campesinas.",
   'intro':"Cocorná queda a unas dos horas de Medellín y casi nadie lo tiene en el radar. Es justo eso lo que lo hace especial: ríos de agua clara, cascadas en medio de la selva y familias campesinas que te reciben en su finca.",
   'body':'''<h2>Dónde queda y cómo es</h2>
-<p>Cocorná está en el Oriente antioqueño, a unos 80 km de Medellín por la autopista Medellín–Bogotá. El pueblo está a unos 1.300 metros de altura, pero los valles donde caminamos son más bajos: clima cálido y húmedo, de 25 a 30 °C de día, y noches más frescas. Llueve seguido, sobre todo de noche, y por eso hay agua en todas partes.</p>
+<p>Cocorná está en el Oriente antioqueño, a unos 80 km de Medellín por la autopista Medellín-Bogotá. El pueblo está a unos 1.300 metros de altura, pero los valles donde caminamos son más bajos: clima cálido y húmedo, de 25 a 30 °C de día, y noches más frescas. Llueve seguido, sobre todo de noche, y por eso hay agua en todas partes.</p>
 <h2>1. El Valle de las Cascadas</h2>
 <p>La caminata más conocida de la zona. Sales de La Piñuela y bajas por caminos campesinos hasta un valle con cascada tras cascada, pozas para nadar y un río que vas cruzando. Se puede hacer en un día, pero es una jornada larga y apurada. La versión de dos días, con una noche en una finca, es la que más recomendamos: vas con calma y ves el valle de verdad.</p>
 <h2>2. El río Melcocho</h2>
@@ -23,11 +23,11 @@ POSTS = [
 <p>En las caminatas de varios días duermes en fincas de familias campesinas. Sencillo, auténtico y con comida casera. Te contamos cómo es en <a class="link" href="../dormir-en-fincas-campesinas/">dormir en fincas campesinas</a>.</p>
 <h2>Cuántos días necesitas</h2>
 <p>Con un día ves una cascada o haces rafting. Con dos días ya puedes hacer el Valle de las Cascadas con calma. Con tres o más combinas caminata, río y campo, y vuelves a Medellín con otra idea de lo que es Antioquia. Mira nuestras <a class="link" href="../../inspiracion/">rutas de 4 a 6 días</a> si tienes más tiempo.</p>'''},
- 'en':{'title':"Things to do in Cocorná: waterfalls, rivers and farm stays",'short':"Things to do in Cocorná",
+ 'en':{'title':"Things to do in Cocorná: waterfalls, rivers, farms",'short':"Things to do in Cocorná",
   'desc':"A guide to Cocorná, Antioquia: the Valley of Waterfalls, the Melcocho river, rafting, abseiling, sugar cane mills and nights on country farms.",
   'intro':"Cocorná is about two hours from Medellín and hardly anyone has it on their radar. That is exactly what makes it special: clear rivers, waterfalls in the middle of the jungle and farming families who welcome you into their home.",
   'body':'''<h2>Where it is and what it is like</h2>
-<p>Cocorná is in Eastern Antioquia, about 80 km from Medellín along the Medellín–Bogotá highway. The town sits at around 1,300 metres, but the valleys where we hike are lower: warm and humid, 25 to 30 °C during the day, with cooler nights. It rains often, mostly at night, which is why there is water everywhere.</p>
+<p>Cocorná is in Eastern Antioquia, about 80 km from Medellín along the Medellín-Bogotá highway. The town sits at around 1,300 metres, but the valleys where we hike are lower: warm and humid, 25 to 30 °C during the day, with cooler nights. It rains often, mostly at night, which is why there is water everywhere.</p>
 <h2>1. The Valley of Waterfalls</h2>
 <p>The best known hike in the area. You start in La Piñuela and walk down country trails into a valley with waterfall after waterfall, pools to swim in and a river you keep crossing. You can do it in one day, but it is a long and rushed day. The two-day version, with a night on a farm, is the one we recommend: you take your time and really see the valley.</p>
 <h2>2. The Melcocho river</h2>
@@ -47,12 +47,12 @@ POSTS = [
  'related':['transporte-4x4','bus-6-personas','valle-de-las-cascadas-2-dias','cascadia-lodge'],
  'es':{'title':"Cómo llegar a Cocorná desde Medellín",'short':"Cómo llegar desde Medellín",
   'desc':"Bus desde la Terminal del Norte, carro propio, van privada o 4x4 desde el aeropuerto de Rionegro: todas las formas de llegar a Cocorná.",
-  'intro':"Cocorná está a unos 80 km de Medellín. Son unas dos horas por la autopista Medellín–Bogotá, y hay varias formas de llegar según tu presupuesto y cuánta logística quieras resolver tú.",
+  'intro':"Cocorná está a unos 80 km de Medellín. Son unas dos horas por la autopista Medellín-Bogotá, y hay varias formas de llegar según tu presupuesto y cuánta logística quieras resolver tú.",
   'body':'''<h2>En bus desde la Terminal del Norte</h2>
-<p>La opción más económica. Los buses hacia el Oriente salen de la Terminal del Norte de Medellín. Para muchas de nuestras caminatas el punto de encuentro es La Piñuela: ahí llega la flota Granada, en la línea Medellín–San Francisco. Dile al conductor que te deje en La Piñuela.</p>
+<p>La opción más económica. Los buses hacia el Oriente salen de la Terminal del Norte de Medellín. Para muchas de nuestras caminatas el punto de encuentro es La Piñuela: ahí llega la flota Granada, en la línea Medellín-San Francisco. Dile al conductor que te deje en La Piñuela.</p>
 <p>Un consejo: el fin de semana los buses de regreso se llenan. Compra tu pasaje de vuelta con anticipación.</p>
 <h2>En carro propio</h2>
-<p>Sales por la autopista Medellín–Bogotá, pasando por Guarne, Marinilla y El Santuario. La vía es buena hasta Cocorná. Para llegar a algunos puntos de partida, como el río Melcocho, el último tramo es destapado: con lluvia es mejor un carro alto.</p>
+<p>Sales por la autopista Medellín-Bogotá, pasando por Guarne, Marinilla y El Santuario. La vía es buena hasta Cocorná. Para llegar a algunos puntos de partida, como el río Melcocho, el último tramo es destapado: con lluvia es mejor un carro alto.</p>
 <h2>En van privada desde Medellín</h2>
 <p>Si son un grupo o no quieren pensar en buses, te recogemos en tu hotel o apartamento en Medellín y te llevamos directo al punto de partida. Te cotizamos según fecha, hora y número de personas.</p>
 <h2>En 4x4 desde el aeropuerto de Rionegro</h2>
@@ -62,12 +62,12 @@ POSTS = [
 <p>Cuéntanos tu fecha y desde dónde sales por WhatsApp, y te decimos cuál es la mejor opción para tu plan.</p>'''},
  'en':{'title':"How to get from Medellín to Cocorná",'short':"How to get there from Medellín",
   'desc':"Bus from the Terminal del Norte, your own car, a private van or a 4x4 from Rionegro airport: every way to get to Cocorná.",
-  'intro':"Cocorná is about 80 km from Medellín. That is roughly two hours along the Medellín–Bogotá highway, and there are several ways to get there depending on your budget and how much logistics you want to sort out yourself.",
+  'intro':"Cocorná is about 80 km from Medellín. That is roughly two hours along the Medellín-Bogotá highway, and there are several ways to get there depending on your budget and how much logistics you want to sort out yourself.",
   'body':'''<h2>By bus from the Terminal del Norte</h2>
-<p>The cheapest option. Buses to Eastern Antioquia leave from Medellín's Terminal del Norte (north bus station). For many of our hikes the meeting point is La Piñuela: the Flota Granada bus on the Medellín–San Francisco line stops there. Ask the driver to drop you in La Piñuela.</p>
+<p>The cheapest option. Buses to Eastern Antioquia leave from Medellín's Terminal del Norte (north bus station). For many of our hikes the meeting point is La Piñuela: the Flota Granada bus on the Medellín-San Francisco line stops there. Ask the driver to drop you in La Piñuela.</p>
 <p>A tip: at weekends the buses back to Medellín fill up. Buy your return ticket in advance.</p>
 <h2>By car</h2>
-<p>Take the Medellín–Bogotá highway, past Guarne, Marinilla and El Santuario. The road is good all the way to Cocorná. To reach some starting points, like the Melcocho river, the last stretch is a dirt road: after rain a higher car is better.</p>
+<p>Take the Medellín-Bogotá highway, past Guarne, Marinilla and El Santuario. The road is good all the way to Cocorná. To reach some starting points, like the Melcocho river, the last stretch is a dirt road: after rain a higher car is better.</p>
 <h2>By private van from Medellín</h2>
 <p>If you are a group or simply don't want to think about buses, we pick you up at your hotel or apartment in Medellín and drive you straight to the starting point. We quote based on date, time and group size.</p>
 <h2>By 4x4 from Rionegro airport</h2>
@@ -181,7 +181,7 @@ POSTS = [
   'body':'''<h2>La mochila</h2>
 <p>Ligera. Para una caminata de dos o tres días basta una mochila de 20 a 30 litros. Lo que no necesitas para caminar se puede quedar en el punto de partida o en tu alojamiento.</p>
 <h2>Ropa</h2>
-<ul class="ticks"><li>Ropa ligera para clima cálido y húmedo (25–30 °C), que seque rápido.</li><li>Un buen suéter para las mañanas y las noches. En rutas altas, como la de Sonsón, hace frío de verdad.</li><li>Manga larga o repelente para los mosquitos.</li><li>Ropa de baño y una toalla pequeña.</li><li>Impermeable: la lluvia llega seguido, sobre todo en la tarde.</li><li>Una muda seca para la noche, en una bolsa plástica.</li></ul>
+<ul class="ticks"><li>Ropa ligera para clima cálido y húmedo (25 a 30 °C), que seque rápido.</li><li>Un buen suéter para las mañanas y las noches. En rutas altas, como la de Sonsón, hace frío de verdad.</li><li>Manga larga o repelente para los mosquitos.</li><li>Ropa de baño y una toalla pequeña.</li><li>Impermeable: la lluvia llega seguido, sobre todo en la tarde.</li><li>Una muda seca para la noche, en una bolsa plástica.</li></ul>
 <h2>Calzado</h2>
 <p>Lo más importante. Zapatos o sandalias de trekking con buen agarre, que se puedan mojar: vas a cruzar ríos y las piedras son resbalosas. Unos tenis viejos con buena suela también sirven. Evita botas pesadas que tarden días en secar.</p>
 <h2>Agua y comida</h2>
@@ -198,7 +198,7 @@ POSTS = [
   'body':'''<h2>The backpack</h2>
 <p>Keep it light. For a two or three-day hike a 20 to 30 litre backpack is enough. Whatever you don't need on the trail can stay at the starting point or at your accommodation.</p>
 <h2>Clothes</h2>
-<ul class="ticks"><li>Light, quick-drying clothes for warm and humid weather (25–30 °C).</li><li>A good sweater for mornings and evenings. On higher routes, like the Sonsón one, it gets really cold.</li><li>Long sleeves or insect repellent.</li><li>Swimwear and a small towel.</li><li>A rain jacket: rain comes often, especially in the afternoon.</li><li>Dry clothes for the evening, in a plastic bag.</li></ul>
+<ul class="ticks"><li>Light, quick-drying clothes for warm and humid weather (25 to 30 °C).</li><li>A good sweater for mornings and evenings. On higher routes, like the Sonsón one, it gets really cold.</li><li>Long sleeves or insect repellent.</li><li>Swimwear and a small towel.</li><li>A rain jacket: rain comes often, especially in the afternoon.</li><li>Dry clothes for the evening, in a plastic bag.</li></ul>
 <h2>Footwear</h2>
 <p>The most important part. Hiking shoes or sandals with good grip that can get wet: you will cross rivers and the stones are slippery. Old trainers with a good sole work too. Avoid heavy boots that take days to dry.</p>
 <h2>Water and food</h2>

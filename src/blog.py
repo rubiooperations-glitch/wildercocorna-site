@@ -83,7 +83,7 @@ for lang in ('es', 'en'):
         os.makedirs(f'{ROOT}/{lp(lang)}blog/{slug}', exist_ok=True)
         open(f'{ROOT}/{lp(lang)}blog/{slug}/index.html', 'w').write(s)
     # ---- index
-    cards = ''.join(f'<a class="tile" href="{p["slug"]}/">{img_tag(up_idx, p["img"], p[lang]["title"], k < 3)}<span class="info"><span class="meta">{t["kicker"]}</span><h3>{html.escape(p[lang]["title"])}</h3>'
+    cards = ''.join(f'<a class="tile" href="{p["slug"]}/">{img_tag(up_idx, p["img"], p[lang]["title"], k < 3)}<span class="info"><span class="meta">{t["kicker"]}</span><h2 class="as-h3">{html.escape(p[lang]["title"])}</h2>'
                     f'<span class="meta bmeta">{html.escape(p[lang]["desc"])}</span><span class="price"><span>{t["read"]}</span><span>→</span></span></span></a>' for k, p in enumerate(POSTS))
     main = (f'<section class="page-head"><div class="wrap"><p class="crumbs"><a href="../">{t["home"]}</a> / Blog</p><h1>{t["h1"]}</h1><p class="lead">{t["lead"]}</p></div></section>\n'
             f'<section class="wrap section"><div class="grid-acts blog-grid">{cards}</div></section>')
