@@ -654,3 +654,22 @@ a.teaser:hover .teaser-h{text-decoration:underline;text-decoration-thickness:2px
 .blog-grid .bmeta{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;opacity:.9;max-width:36ch}
 @media (max-width:760px){.post-body p{font-size:17px;line-height:28px}.post-cta{padding:22px}}
 .tile h2.as-h3{font-size:22px;line-height:27px;color:#fff;margin:0}
+
+/* lf: powered by Lustrumfiesta */
+.lf-foot{display:flex!important;flex-direction:column;align-items:flex-start;gap:6px;margin-top:22px;padding:14px 0 0!important;border-top:1px solid #2c2c2a;text-decoration:none!important}
+.lf-foot .lf-pb{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#A5A5A0}
+.lf-foot .lf-logo{width:150px;height:auto;display:block}
+.lf-foot .lf-fl{font-size:13px;color:#A5A5A0;line-height:1.4}
+.lf-foot:hover .lf-fl{color:#fff}
+.lf-card{margin-top:36px;background:var(--green);color:#F3EDE4;border-radius:18px;padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;gap:14px}
+.lf-card h2,.lf-card h3{color:#fff;margin:0;max-width:22ch}
+.lf-card>p{margin:0;max-width:62ch;color:#E4DED3}
+.lf-top{display:flex}.lf-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.lf-brand .lf-pb{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#C9C2B5}
+.lf-brand .lf-logo{width:176px;height:auto;display:block}
+.lf-stats{list-style:none;margin:10px 0 4px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.lf-stats li{display:flex;flex-direction:column;gap:4px;border-top:1px solid rgba(255,255,255,.18);padding-top:12px}
+.lf-stats b{font-size:clamp(28px,3.4vw,40px);line-height:1;color:var(--gold);font-weight:700}
+.lf-stats span{font-size:14px;color:#D8D2C6;line-height:1.35}
+.lf-link{color:#fff;font-weight:600;text-decoration:none;align-self:flex-start}.lf-link:hover{text-decoration:underline}
+@media (max-width:760px){.lf-stats{grid-template-columns:1fr 1fr}.lf-brand{flex-wrap:wrap;gap:8px}}
