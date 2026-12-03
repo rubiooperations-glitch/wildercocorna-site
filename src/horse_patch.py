@@ -43,7 +43,7 @@ def horse_tiles(l, href_pre, img_pre, skip=None):
     for slug, d in c['pages'].items():
         if slug == skip: continue
         out.append(tile(l, f'{href_pre}expediciones/{slug}/', img_pre + d['hero'][0], d['hero'][1], d['hero'][2], d['hero'][3], d['tilemeta'], d['short'], d['lvl'], d['tileprice'], d['tag'], ('La Piñuela', 'La Piñuela')))
-    cabmeta = '1, 2 or 3 days' if l == 'en' else '1, 2 o 3 días'
+    cabmeta = 'About 4 hours' if l == 'en' else 'Unas 4 horas'
     cabprice = 'from 470,000 COP pp' if l == 'en' else 'desde 470.000 COP pp'
     calt = 'Smiling rider on a white horse on a country trail in Cocorná' if l == 'en' else 'Jinete sonriente en un caballo blanco en un camino rural de Cocorná'
     if skip != 'cabalgata':
