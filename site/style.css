@@ -673,3 +673,6 @@ a.teaser:hover .teaser-h{text-decoration:underline;text-decoration-thickness:2px
 .lf-stats span{font-size:14px;color:#D8D2C6;line-height:1.35}
 .lf-link{color:#fff;font-weight:600;text-decoration:none;align-self:flex-start}.lf-link:hover{text-decoration:underline}
 @media (max-width:760px){.lf-stats{grid-template-columns:1fr 1fr}.lf-brand{flex-wrap:wrap;gap:8px}}
+/* hz: on horseback */
+.hz-blk{margin-top:64px;display:flex;flex-direction:column;gap:24px}
+.hz-note a{font-weight:600}
