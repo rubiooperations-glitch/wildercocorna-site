@@ -31,14 +31,14 @@ P = {
    'valle-de-las-cascadas-a-caballo-1-dia': dict(
      title='Valle de las Cascadas on horseback · 1 day', h1='Valle de las Cascadas on horseback, 1 day', short='Valle de las Cascadas on horseback · 1 day',
      desc='A full day on horseback to the waterfalls of the Valle de las Cascadas with Nestor, a local guide. Lunch and transport from La Piñuela included.',
-     hero=('valle-cascadas-rio.webp', 'Misty mountains with waterfalls in the Valle de las Cascadas', 960, 640), lvl=2,
+     hero=('valle-a-caballo-ladera.webp', 'Rider on a white horse on a green hillside in the Valle de las Cascadas', 960, 720), lvl=2,
      lead='Ride instead of hike: a full day on horseback through the Santo Domingo river valley to the waterfalls, with Nestor, a local guide who knows every trail. Lunch and transport from La Piñuela are included.',
      facts=[('Duration', '1 day'), ('Group', 'Max. 8 riders'), ('Guide', 'Nestor (in Spanish)'), ('Meals', 'Lunch')],
      note='Book at least 2 days ahead: Nestor needs time to prepare the horses and mules. Some riding experience helps; if in doubt, message us.',
      inc=['Horse or mule with saddle', 'Local guide (Nestor, in Spanish)', 'Lunch', 'Transport from La Piñuela'],
      exc=['Transport from Medellín (we can quote it)', 'Drinks and personal expenses'],
      itin=[('Day 1', 'Pick-up in La Piñuela and drive to the horses. Ride into the Valle de las Cascadas with Nestor, past the waterfalls and pools of the Santo Domingo river, with time to swim. Lunch in the valley. In the afternoon, ride back and transport to La Piñuela.')],
-     gal=[('rio-montanas.webp', 'River between green mountains in Cocorná', 820, 548), ('valle-cascada.webp', 'Tall waterfall in the Valle de las Cascadas', 548, 820), ('puente-colgante.webp', 'Hanging bridge in the Valle de las Cascadas', 615, 820)],
+     gal=[('valle-a-caballo-selva.webp', 'Rider on a white horse on a forest trail in Cocorná', 820, 615), ('valle-a-caballo-cielo.webp', 'Rider on a brown horse under a big sky in the Valle de las Cascadas', 615, 820), ('valle-cascada.webp', 'Tall waterfall in the Valle de las Cascadas', 548, 820)],
      before=['Max. 8 riders per group. The price per person depends on the group size.', 'In bad weather we reschedule or offer you an alternative.', 'Prefer to walk? <a href="../valle-de-las-cascadas-1-dia/">See the 1-day hike</a>.'],
      price=390000, rows=[(2, 545000), (4, 465000), (8, 390000)], dur='1 day', from_='from 390,000 COP', sub='per person · group of 8 (max. 8) · prices by group size below',
      wa="Hi, I'd like to book the 1-day Valle de las Cascadas on horseback.", form='Valle de las Cascadas on horseback, 1 day',
@@ -46,7 +46,7 @@ P = {
    'valle-de-las-cascadas-a-caballo-2-dias': dict(
      title='Valle de las Cascadas on horseback · 2 days', h1='Valle de las Cascadas on horseback, 2 days', short='Valle de las Cascadas on horseback · 2 days',
      desc='Two days on horseback in the Valle de las Cascadas with Nestor: waterfalls, river pools and a night at a family farm in the valley. Meals included.',
-     hero=('cascada-dron.webp', 'Aerial view of a waterfall in the Valle de las Cascadas', 960, 540), lvl=2,
+     hero=('valle-a-caballo-guia.webp', 'Local guide on horseback on a jungle trail in the Valle de las Cascadas', 960, 720), lvl=2,
      lead='Two days on horseback in the Valle de las Cascadas. You ride with Nestor to the waterfalls of the Santo Domingo river, sleep at a family farm in the valley and ride back the next day, without rushing.',
      facts=[('Duration', '2 days / 1 night'), ('Group', 'Max. 8 riders'), ('Guide', 'Nestor (in Spanish)'), ('Night', 'Family farm')],
      note='Book at least 2 days ahead: Nestor needs time to prepare the horses and mules. Some riding experience helps; if in doubt, message us.',
@@ -54,7 +54,7 @@ P = {
      exc=['Transport from Medellín (we can quote it)', 'Drinks and personal expenses'],
      itin=[('Day 1', 'Pick-up in La Piñuela and drive to the horses. Ride into the Valle de las Cascadas with Nestor, with stops at waterfalls and pools to swim. Lunch in the valley, then on to the family farm where you sleep. Dinner at the farm.'),
            ('Day 2', 'Breakfast at the farm and a quiet morning in the valley. After lunch, ride back and transport to La Piñuela.')],
-     gal=[('rio-montanas.webp', 'River between green mountains in Cocorná', 820, 548), ('valle-cascada.webp', 'Tall waterfall in the Valle de las Cascadas', 548, 820), ('puente-colgante.webp', 'Hanging bridge in the Valle de las Cascadas', 615, 820)],
+     gal=[('valle-a-caballo-sendero.webp', 'Rider on horseback on a sunny trail in the Valle de las Cascadas', 615, 820), ('valle-a-caballo-cielo.webp', 'Rider on a brown horse under a big sky in the Valle de las Cascadas', 615, 820), ('rio-montanas.webp', 'River between green mountains in Cocorná', 820, 548)],
      before=['Max. 8 riders per group. We quote the price for your group on WhatsApp.', 'In bad weather we reschedule or offer you an alternative.', 'Prefer to walk? <a href="../valle-de-las-cascadas-2-dias/">See the 2-day hike</a>.'],
      price=None, dur='2 days / 1 night', wa="Hi, I'd like information about the 2-day Valle de las Cascadas on horseback.", form='Valle de las Cascadas on horseback, 2 days',
      tilemeta='2 days / 1 night · max. 8 riders', tileprice='Ask for the price', tag='2 days'),
@@ -67,14 +67,14 @@ P = {
    'valle-de-las-cascadas-a-caballo-1-dia': dict(
      title='Valle de las Cascadas a caballo · 1 día', h1='Valle de las Cascadas a caballo, 1 día', short='Valle de las Cascadas a caballo · 1 día',
      desc='Un día completo a caballo hasta las cascadas del Valle de las Cascadas con Nestor, guía local. Almuerzo y transporte desde La Piñuela incluidos.',
-     hero=('valle-cascadas-rio.webp', 'Montañas con cascadas y neblina en el Valle de las Cascadas', 960, 640), lvl=2,
+     hero=('valle-a-caballo-ladera.webp', 'Jinete en un caballo blanco en una ladera verde del Valle de las Cascadas', 960, 720), lvl=2,
      lead='Cabalga en vez de caminar: un día completo a caballo por el cañón del río Santo Domingo hasta las cascadas, con Nestor, un guía local que conoce cada sendero. Almuerzo y transporte desde La Piñuela incluidos.',
      facts=[('Duración', '1 día'), ('Grupo', 'Máx. 8 jinetes'), ('Guía', 'Nestor (en español)'), ('Comidas', 'Almuerzo')],
      note='Reserva con al menos 2 días de anticipación: Nestor necesita tiempo para preparar los caballos y las mulas. Ayuda tener algo de experiencia montando; ante la duda, escríbenos.',
      inc=['Caballo o mula con montura', 'Guía local (Nestor, en español)', 'Almuerzo', 'Transporte desde La Piñuela'],
      exc=['Transporte desde Medellín (lo cotizamos si quieres)', 'Bebidas y gastos personales'],
      itin=[('Día 1', 'Recogida en La Piñuela y viaje hasta los caballos. Cabalgata con Nestor hacia el Valle de las Cascadas, entre las cascadas y pozas del río Santo Domingo, con tiempo para nadar. Almuerzo en el valle. Por la tarde, regreso a caballo y transporte a La Piñuela.')],
-     gal=[('rio-montanas.webp', 'Río entre montañas verdes en Cocorná', 820, 548), ('valle-cascada.webp', 'Cascada alta en el Valle de las Cascadas', 548, 820), ('puente-colgante.webp', 'Puente colgante en el Valle de las Cascadas', 615, 820)],
+     gal=[('valle-a-caballo-selva.webp', 'Jinete en un caballo blanco en un sendero de bosque en Cocorná', 820, 615), ('valle-a-caballo-cielo.webp', 'Jinete en un caballo café bajo un gran cielo en el Valle de las Cascadas', 615, 820), ('valle-cascada.webp', 'Cascada alta en el Valle de las Cascadas', 548, 820)],
      before=['Máximo 8 jinetes por grupo. El precio por persona depende del tamaño del grupo.', 'Con mal tiempo reprogramamos o te ofrecemos una alternativa.', '¿Prefieres caminar? <a href="../valle-de-las-cascadas-1-dia/">Mira la caminata de 1 día</a>.'],
      price=390000, rows=[(2, 545000), (4, 465000), (8, 390000)], dur='1 día', from_='desde 390.000 COP', sub='por persona · grupo de 8 (máx. 8) · precio por tamaño de grupo abajo',
      wa='Hola, quiero reservar el Valle de las Cascadas a caballo de 1 día.', form='Valle de las Cascadas a caballo, 1 día',
@@ -82,7 +82,7 @@ P = {
    'valle-de-las-cascadas-a-caballo-2-dias': dict(
      title='Valle de las Cascadas a caballo · 2 días', h1='Valle de las Cascadas a caballo, 2 días', short='Valle de las Cascadas a caballo · 2 días',
      desc='Dos días a caballo en el Valle de las Cascadas con Nestor: cascadas, pozas del río y una noche en una finca campesina del valle. Comidas incluidas.',
-     hero=('cascada-dron.webp', 'Vista aérea de una cascada en el Valle de las Cascadas', 960, 540), lvl=2,
+     hero=('valle-a-caballo-guia.webp', 'Guía local a caballo en un sendero de selva del Valle de las Cascadas', 960, 720), lvl=2,
      lead='Dos días a caballo en el Valle de las Cascadas. Cabalgas con Nestor hasta las cascadas del río Santo Domingo, duermes en una finca campesina del valle y regresas al día siguiente, sin afán.',
      facts=[('Duración', '2 días / 1 noche'), ('Grupo', 'Máx. 8 jinetes'), ('Guía', 'Nestor (en español)'), ('Noche', 'Finca campesina')],
      note='Reserva con al menos 2 días de anticipación: Nestor necesita tiempo para preparar los caballos y las mulas. Ayuda tener algo de experiencia montando; ante la duda, escríbenos.',
@@ -90,7 +90,7 @@ P = {
      exc=['Transporte desde Medellín (lo cotizamos si quieres)', 'Bebidas y gastos personales'],
      itin=[('Día 1', 'Recogida en La Piñuela y viaje hasta los caballos. Cabalgata con Nestor hacia el Valle de las Cascadas, con paradas en cascadas y pozas para nadar. Almuerzo en el valle y luego a la finca campesina donde duermes. Cena en la finca.'),
            ('Día 2', 'Desayuno en la finca y una mañana tranquila en el valle. Después del almuerzo, regreso a caballo y transporte a La Piñuela.')],
-     gal=[('rio-montanas.webp', 'Río entre montañas verdes en Cocorná', 820, 548), ('valle-cascada.webp', 'Cascada alta en el Valle de las Cascadas', 548, 820), ('puente-colgante.webp', 'Puente colgante en el Valle de las Cascadas', 615, 820)],
+     gal=[('valle-a-caballo-sendero.webp', 'Jinete a caballo en un sendero soleado del Valle de las Cascadas', 615, 820), ('valle-a-caballo-cielo.webp', 'Jinete en un caballo café bajo un gran cielo en el Valle de las Cascadas', 615, 820), ('rio-montanas.webp', 'Río entre montañas verdes en Cocorná', 820, 548)],
      before=['Máximo 8 jinetes por grupo. Te cotizamos el precio para tu grupo por WhatsApp.', 'Con mal tiempo reprogramamos o te ofrecemos una alternativa.', '¿Prefieres caminar? <a href="../valle-de-las-cascadas-2-dias/">Mira la caminata de 2 días</a>.'],
      price=None, dur='2 días / 1 noche', wa='Hola, quiero información sobre el Valle de las Cascadas a caballo de 2 días.', form='Valle de las Cascadas a caballo, 2 días',
      tilemeta='2 días / 1 noche · máx. 8 jinetes', tileprice='Consulta el precio', tag='2 días'),
@@ -118,9 +118,9 @@ def horse_tiles(l, href_pre, img_pre, skip=None):
         out.append(tile(l, f'{href_pre}expediciones/{slug}/', img_pre + d['hero'][0], d['hero'][1], d['hero'][2], d['hero'][3], d['tilemeta'], d['short'], d['lvl'], d['tileprice'], d['tag'], ('La Piñuela', 'La Piñuela')))
     cabmeta = '1, 2 or 3 days' if l == 'en' else '1, 2 o 3 días'
     cabprice = 'from 470,000 COP pp' if l == 'en' else 'desde 470.000 COP pp'
-    calt = 'Mules saddled up at a farm in Cocorná' if l == 'en' else 'Mulas preparadas en una finca de Cocorná'
+    calt = 'Smiling rider on a white horse on a country trail in Cocorná' if l == 'en' else 'Jinete sonriente en un caballo blanco en un camino rural de Cocorná'
     if skip != 'cabalgata':
-        out.append(tile(l, f'{href_pre}expediciones/cabalgata/', img_pre + 'mulas.webp', calt, 820, 614, cabmeta, c['cab'], 2, cabprice))
+        out.append(tile(l, f'{href_pre}expediciones/cabalgata/', img_pre + 'cabalgata-sendero.webp', calt, 615, 820, cabmeta, c['cab'], 2, cabprice))
     return out
 
 def build_page(l, slug, d):
@@ -202,6 +202,8 @@ for l in ('en', 'es'):
         build_page(l, slug, d)
 
 # ---------- site-wide edits ----------
+CAB_T = {'en': ('cabalgata-sendero.webp', 'Smiling rider on a white horse on a country trail in Cocorná', 615, 820), 'es': ('cabalgata-sendero.webp', 'Jinete sonriente en un caballo blanco en un camino rural de Cocorná', 615, 820)}
+CAB_H = {'en': ('valle-a-caballo-selva.webp', 'Rider on a white horse on a forest trail in Cocorná', 820, 615), 'es': ('valle-a-caballo-selva.webp', 'Jinete en un caballo blanco en un sendero de bosque en Cocorná', 820, 615)}
 for f in glob.glob(f'{R}/**/*.html', recursive=True):
     h = open(f).read(); o = h
     l = 'es' if os.path.relpath(f, R).startswith('es/') else 'en'
@@ -213,6 +215,10 @@ for f in glob.glob(f'{R}/**/*.html', recursive=True):
     h = re.sub(rf'(<a href="([^"]*)expediciones/#caminatas">{hk}</a>)', lambda m: m.group(1) + f'<a href="{m.group(2)}expediciones/#caballo">{c["cat"]}</a>', h)
     # footer expeditions list
     h = re.sub(r'(<li><a href="([^"]*)expediciones/#basecamp">[^<]*</a></li>)', lambda m: m.group(1) + f'<li><a href="{m.group(2)}expediciones/#caballo">{c["cat"]}</a></li>', h, count=1)
+    # cabalgata tiles everywhere: new photo
+    f_, a_, w_, h_ = CAB_T[l]
+    h = re.sub(r'(<a class="tile" href="[^"]*expediciones/cabalgata/">(?:<span class="tag">[^<]*</span>)?<img decoding="async" src="[^"]*img/)[^"]+(" alt=")[^"]*(" loading="lazy" width=")\d+(" height=")\d+',
+               lambda m: f'{m.group(1)}{f_}{m.group(2)}{a_}{m.group(3)}{w_}{m.group(4)}{h_}', h)
     # chips on the expeditions page
     h = re.sub(r'<a href="#caballo">[^<]*</a>', '', h)
     h = h.replace(f'<a href="#caminatas">{hk}</a>', f'<a href="#caminatas">{hk}</a><a href="#caballo">{c["cat"]}</a>')
@@ -254,6 +260,10 @@ for l in ('en', 'es'):
         tip = '¿Buscas las cascadas? <a href="../valle-de-las-cascadas-a-caballo-1-dia/">Cabalga al Valle de las Cascadas</a> en 1 o 2 días.'
     h = re.sub(r'<li class="hz-tip">.*?</li>', '', h)
     i = h.find('<h2>Before you book</h2>' if l == 'en' else '<h2>Antes de reservar</h2>')
+    f_, a_, w_, h_ = CAB_H[l]
+    h = h.replace('"image": "https://wildercocorna.com/img/mulas.webp"', f'"image": "https://wildercocorna.com/img/{f_}"')
+    h = re.sub(r'(<section class="trip-hero"><img decoding="async" src="[^"]*img/)[^"]+(" alt=")[^"]*(" fetchpriority="high" width=")\d+(" height=")\d+',
+               lambda m: f'{m.group(1)}{f_}{m.group(2)}{a_}{m.group(3)}{w_}{m.group(4)}{h_}', h, count=1)
     if i > 0:
         k = h.find('<ul class="ticks">', i) + len('<ul class="ticks">')
         h = h[:k] + f'<li class="hz-tip">{tip}</li>' + h[k:]
