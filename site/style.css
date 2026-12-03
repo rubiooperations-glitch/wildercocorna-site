@@ -655,6 +655,10 @@ a.teaser:hover .teaser-h{text-decoration:underline;text-decoration-thickness:2px
 @media (max-width:760px){.post-body p{font-size:17px;line-height:28px}.post-cta{padding:22px}}
 .tile h2.as-h3{font-size:22px;line-height:27px;color:#fff;margin:0}
 
+/* hz: on horseback */
+.hz-blk{margin-top:64px;display:flex;flex-direction:column;gap:24px}
+.hz-note a{font-weight:600}
+
 /* lf: powered by Lustrumfiesta */
 .lf-foot{display:flex!important;flex-direction:column;align-items:flex-start;gap:6px;margin-top:22px;padding:14px 0 0!important;border-top:1px solid #2c2c2a;text-decoration:none!important}
 .lf-foot .lf-pb{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#A5A5A0}
@@ -673,6 +677,3 @@ a.teaser:hover .teaser-h{text-decoration:underline;text-decoration-thickness:2px
 .lf-stats span{font-size:14px;color:#D8D2C6;line-height:1.35}
 .lf-link{color:#fff;font-weight:600;text-decoration:none;align-self:flex-start}.lf-link:hover{text-decoration:underline}
 @media (max-width:760px){.lf-stats{grid-template-columns:1fr 1fr}.lf-brand{flex-wrap:wrap;gap:8px}}
-/* hz: on horseback */
-.hz-blk{margin-top:64px;display:flex;flex-direction:column;gap:24px}
-.hz-note a{font-weight:600}

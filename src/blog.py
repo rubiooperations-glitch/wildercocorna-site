@@ -35,9 +35,18 @@ def shell(tpl_file, old, new, lang, title, desc, main, ld, img=None):
     s = re.sub(r'<main id="main">.*?</main>', '<main id="main">\n' + main + '\n</main>', s, 1, flags=re.S)
     return s
 
-def tiles(lang, slugs):
+def alt_img(lang, sl, avoid):
+    # another photo from the expedition page itself, so a post never shows the same photo twice
+    pg = open(f'{ROOT}/{lp(lang)}expediciones/{sl}/index.html').read()
+    for m in re.finditer(r'<img[^>]*src="[^"]*img/([^"/]+\.webp)"[^>]*alt="([^"]*)"', pg):
+        f = m.group(1)
+        if f not in avoid and not re.search(r'-(800|700)\.webp$', f) and f != 'lustrumfiesta-logo.png':
+            return f, m.group(2)
+    return None
+
+def tiles(lang, slugs, avoid=()):
     lst = open(f'{ROOT}/{lp(lang)}expediciones/index.html').read()
-    out = []
+    out = []; used = set(avoid)
     for sl in slugs:
         m = re.search(r'<a class="tile[^"]*" href="[^"]*expediciones/' + sl + r'/">.*?</a>', lst, re.S) or \
             re.search(r'<a class="tile[^"]*" href="' + sl + r'/">.*?</a>', lst, re.S)
@@ -46,6 +55,14 @@ def tiles(lang, slugs):
         t = re.sub(r'href="[^"]*"', f'href="../../expediciones/{sl}/"', t, 1)
         t = re.sub(r'src="(\.\./)+img/', lambda x: 'src="' + ('../../../' if lang == 'es' else '../../') + 'img/', t)
         t = t.replace(' fetchpriority="high"', '').replace('loading="eager"', 'loading="lazy"')
+        im = re.search(r'<img[^>]*src="[^"]*img/([^"]+)"[^>]*>', t)
+        if im and im.group(1) in used:
+            a = alt_img(lang, sl, used)
+            if a:
+                w, h = Image.open(f'{ROOT}/img/{a[0]}').size
+                t = t.replace(im.group(0), f'<img decoding="async" src="{"../../../" if lang == "es" else "../../"}img/{a[0]}" alt="{a[1]}" loading="lazy" width="{w}" height="{h}">')
+                im = re.search(r'<img[^>]*src="[^"]*img/([^"]+)"[^>]*>', t)
+        if im: used.add(im.group(1))
         out.append(t)
     return '<div class="grid-acts">' + ''.join(out) + '</div>'
 
@@ -71,7 +88,7 @@ for lang in ('es', 'en'):
                 f'<section class="wrap section narrow post"><figure class="post-hero">{img_tag(up_post, p["img"], c["title"], True)}</figure>\n<div class="post-body">{c["body"]}</div>\n'
                 f'<div class="post-cta box"><p class="kicker">Wilder Cocorná</p><h2>{t["cta_h"]}</h2><p>{t["cta_p"]}</p><a class="btn wa" href="{wa(lang)}" target="_blank" rel="noopener">{t["cta_b"]}</a></div>\n'
                 f'<div class="post-more"><p class="kicker">{t["more"]}</p><ul class="arrows">{more}</ul></div></section>\n'
-                f'<section class="band"><div class="wrap section"><h2>{t["rel"]}</h2>{tiles(lang, p["related"])}</div></section>')
+                f'<section class="band"><div class="wrap section"><h2>{t["rel"]}</h2>{tiles(lang, p["related"], {p["img"]} | set(re.findall(r"img/([^\"]+)", c["body"])))}</div></section>')
         url = BASE + lp(lang, f'blog/{slug}/')
         ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": c['title'], "description": c['desc'],
               "image": BASE + 'img/' + p['img'], "datePublished": p['date'], "dateModified": p['date'], "inLanguage": lang,
