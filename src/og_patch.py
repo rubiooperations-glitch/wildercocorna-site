@@ -1,6 +1,6 @@
 import re,sys,urllib.parse
 ROOT=sys.argv[1]
-WA='https://wa.me/573504186252?text='
+WA='https://wa.me/573000807727?text='
 C={'es':dict(k='Grupos abiertos',h='Solo o en pareja, camina en grupo.',p='Nuestras expediciones son privadas, pero si viajas solo o en pareja te unimos con otros viajeros que van en las mismas fechas. Así se reparte el costo del guía y del transporte, y el precio por persona baja. No hay mínimo de personas: tú eliges si prefieres ir en privado o en grupo.',
  s=['Nos dices la expedición y tus fechas.','Buscamos viajeros con las mismas fechas.','Cuando todos confirman, el precio por persona baja.'],
  n='Ojo: un grupo abierto solo es seguro cuando todos los viajeros han confirmado. Te avisamos por WhatsApp en cuanto esté listo.',

@@ -4,7 +4,7 @@
 import re, sys, os, json, urllib.parse, glob
 R = sys.argv[1]
 SVG = '<svg viewBox="0 0 24 16" aria-hidden="true"><path d="M1 15 L8 4 L11 8 L15 1 L23 15 Z"/></svg>'
-WA = 'https://wa.me/573504186252?text='
+WA = 'https://wa.me/573000807727?text='
 BASE = 'https://wildercocorna.com/'
 
 def lvl(n, l):

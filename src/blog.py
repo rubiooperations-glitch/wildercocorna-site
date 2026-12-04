@@ -72,7 +72,7 @@ def img_tag(src_rel, file, alt, eager=False):
 
 def wa(lang):
     import urllib.parse
-    return 'https://wa.me/573504186252?text=' + urllib.parse.quote(T[lang]['wa'])
+    return 'https://wa.me/573000807727?text=' + urllib.parse.quote(T[lang]['wa'])
 
 for lang in ('es', 'en'):
     t = T[lang]

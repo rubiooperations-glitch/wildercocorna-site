@@ -1,7 +1,7 @@
 """Nieuwe inspiratiepagina met routes (bouwblokken). Patcht live/inspiracion (EN) en live/es/inspiracion (ES)."""
 import re, sys, urllib.parse
 
-WA = 'https://wa.me/573504186252?text='
+WA = 'https://wa.me/573000807727?text='
 def wa(t): return WA + urllib.parse.quote(t, safe='')
 
 # (id, img, days, diff, price4, price2, {lang: (name, route, tag, note, [(label,title,line)...])})
