@@ -11,9 +11,9 @@ T = {
   st=[('11','years of experience'),('15,000','travellers brought to Latin America'),('5,000','travellers a year'),('300','group trips a year')],
   vis='Visit lustrumfiesta.nl',
   ah='Backed by Lustrumfiesta',
-  ap='Wilder Cocorná is powered by Lustrumfiesta, a Dutch travel organiser with 11 years of experience in Latin America. For your agency that means a local operator in Cocorná with the reliability of a large organisation behind it, and our own registration as a travel agency (RNT 187226, Rubio Operations S.A.S.).',
+  ap='Wilder Cocorná is powered by Lustrumfiesta, a Dutch travel organiser with 11 years of experience in Latin America. For your agency that means a local operator in Cocorná with the reliability of a large organisation behind it, and our own registration as a tour operator (RNT 309650, Rubio Operations S.A.S.).',
   fq='Who is behind Wilder Cocorná?',
-  fa='Wilder Cocorná is operated by Rubio Operations S.A.S. (NIT 901.210.081-6), a registered travel agency with RNT 187226, and is powered by Lustrumfiesta, a Dutch travel organiser with 11 years of experience in Latin America. Lustrumfiesta takes 5,000 travellers on 300 group trips a year and has brought 15,000 travellers to Latin America so far. Our guides and hosts are local people from Cocorná.'),
+  fa='Wilder Cocorná is operated by Rubio Operations S.A.S. (NIT 901.210.081-6), a registered tour operator (agencia de viajes operadora) with RNT 309650, and is powered by Lustrumfiesta, a Dutch travel organiser with 11 years of experience in Latin America. Lustrumfiesta takes 5,000 travellers on 300 group trips a year and has brought 15,000 travellers to Latin America so far. Our guides and hosts are local people from Cocorná.'),
  'es': dict(
   pb='Con el respaldo de', fl='Organizador de viajes holandés · 11 años · 15.000 viajeros a Latinoamérica',
   k='Con el respaldo de Lustrumfiesta', h='Pequeños y locales en el camino. Grandes y con experiencia detrás.',
@@ -21,9 +21,9 @@ T = {
   st=[('11','años de experiencia'),('15.000','viajeros llevados a Latinoamérica'),('5.000','viajeros al año'),('300','viajes en grupo al año')],
   vis='Visita lustrumfiesta.nl',
   ah='Con el respaldo de Lustrumfiesta',
-  ap='Wilder Cocorná cuenta con el respaldo de Lustrumfiesta, un organizador de viajes holandés con 11 años de experiencia en Latinoamérica. Para tu agencia significa un operador local en Cocorná con la confiabilidad de una gran organización detrás, y con nuestro propio registro como agencia de viajes (RNT 187226, Rubio Operations S.A.S.).',
+  ap='Wilder Cocorná cuenta con el respaldo de Lustrumfiesta, un organizador de viajes holandés con 11 años de experiencia en Latinoamérica. Para tu agencia significa un operador local en Cocorná con la confiabilidad de una gran organización detrás, y con nuestro propio registro como agencia de viajes operadora (RNT 309650, Rubio Operations S.A.S.).',
   fq='¿Quién está detrás de Wilder Cocorná?',
-  fa='Wilder Cocorná es operado por Rubio Operations S.A.S. (NIT 901.210.081-6), agencia de viajes registrada con RNT 187226, y cuenta con el respaldo de Lustrumfiesta, un organizador de viajes holandés con 11 años de experiencia en Latinoamérica. Lustrumfiesta lleva 5.000 viajeros al año en 300 viajes en grupo y ya ha llevado 15.000 viajeros a Latinoamérica. Nuestros guías y anfitriones son gente local de Cocorná.'),
+  fa='Wilder Cocorná es operado por Rubio Operations S.A.S. (NIT 901.210.081-6), agencia de viajes operadora registrada con RNT 309650, y cuenta con el respaldo de Lustrumfiesta, un organizador de viajes holandés con 11 años de experiencia en Latinoamérica. Lustrumfiesta lleva 5.000 viajeros al año en 300 viajes en grupo y ya ha llevado 15.000 viajeros a Latinoamérica. Nuestros guías y anfitriones son gente local de Cocorná.'),
 }
 
 def logo(pre, w=176):
