@@ -54,6 +54,7 @@ def tiles(lang, slugs, avoid=()):
         t = m.group(0)
         t = re.sub(r'href="[^"]*"', f'href="../../expediciones/{sl}/"', t, 1)
         t = re.sub(r'src="(\.\./)+img/', lambda x: 'src="' + ('../../../' if lang == 'es' else '../../') + 'img/', t)
+        t = re.sub(r'(src="|, |srcset=")(\.\./)+img/', lambda x: x.group(1) + ('../../../' if lang == 'es' else '../../') + 'img/', t)
         t = t.replace(' fetchpriority="high"', '').replace('loading="eager"', 'loading="lazy"')
         im = re.search(r'<img[^>]*src="[^"]*img/([^"]+)"[^>]*>', t)
         if im and im.group(1) in used:
