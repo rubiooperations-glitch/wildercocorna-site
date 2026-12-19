@@ -2,6 +2,7 @@
 # Prices from Prijsdatabase 2027 (16 Dec 2026): 1 car for 2-4 people (2 x 100,000), 2 cars for 5-8, chiva from 9.
 # The Spanish-guide option on the Valle 1-day page now also starts in La Piñuela with the 4x4 included.
 # Idempotent. Usage: python3 src/valle_4x4_patch.py site
+# NB (19 Dec 2026): start is now Cascadia Cocorná for Valle 1/2/3 + Teta: always run src/start_cascadia_patch.py after this script.
 import sys, glob, re
 R = sys.argv[1]
 P = {
