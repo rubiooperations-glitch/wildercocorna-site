@@ -61,6 +61,7 @@ for f in glob.glob(f'{ROOT}/**/*.html', recursive=True):
         else:
             pre = os.path.relpath(ROOT, os.path.dirname(f)).replace(os.sep, '/') + '/'
             if pre == './': pre = ''
+        if rel == '404.html': pre = '/'          # 404 is served on any URL depth: absolute path
         foot = (f'<a class="lf-foot" href="{LF}" target="_blank" rel="noopener">'
                 f'<span class="lf-pb">{t["pb"]}</span>{logo(pre,150)}<span class="lf-fl">{t["fl"]}</span></a>')
         # after the brand description paragraph in the first footer column
